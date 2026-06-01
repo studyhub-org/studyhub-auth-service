@@ -1,0 +1,1 @@
+# studyhub-auth-service
